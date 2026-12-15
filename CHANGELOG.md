@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.19.1](https://github.com/rolehippie/rclone/compare/v2.19.0...v2.19.1) (2026-12-15)
+
+* automated readme update [skip ci] ([448141f](https://github.com/rolehippie/rclone/commit/448141fa5d67a847adf7c5c76be8f466332bb9fd))
+
+### Dependencies
+
+* **patch:** update dependency rclone/rclone to v1.76.1 ([#151](https://github.com/rolehippie/rclone/issues/151)) ([a288238](https://github.com/rolehippie/rclone/commit/a288238fce2bfdaf8c1def44190a5761c3a11361))
+
 ## [2.19.0](https://github.com/rolehippie/rclone/compare/v2.18.0...v2.19.0) (2026-12-07)
 
 * automated release update [skip ci] ([64f1d57](https://github.com/rolehippie/rclone/commit/64f1d5735e20a3acdb3dec4993c1e8f3922ba716))
